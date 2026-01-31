@@ -1,0 +1,5 @@
+streamlit
+ocrmypdf
+Pillow
+img2pdf
+cffi

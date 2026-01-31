@@ -1,0 +1,5 @@
+tesseract-ocr
+tesseract-ocr-kor
+tesseract-ocr-eng
+ghostscript
+libgl1
